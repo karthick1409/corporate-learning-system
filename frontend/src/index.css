@@ -1,0 +1,8 @@
+/* Minimal global overrides — MUI handles most styling */
+body { margin: 0; }
+a { text-decoration: none; color: inherit; }
+
+/* Chart.js containers */
+.chart-wrap { position: relative; height: 200px; margin-top: 0.25rem; }
+.chart-empty { color: #64748b; font-size: 0.85rem; margin: 2rem 0; text-align: center; }
+.chart-caption { text-align: center; font-size: 0.8rem; color: #64748b; margin: 0.5rem 0 0; }
